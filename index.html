@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manel Ben Rached | Full-Stack Web Developer (.NET · Symfony · Angular)</title>
+  <meta name="description" content="Manel Ben Rached, computer engineer and full-stack web developer with 5+ years of experience in ASP.NET Core, C#, Symfony, PHP, Laravel, Spring Boot, Angular, REST APIs, ERP systems and DevOps. Open to international opportunities, relocation and remote work." />
+  <meta name="author" content="Manel Ben Rached" />
+
+  <meta property="og:title" content="Manel Ben Rached | Full-Stack Web Developer" />
+  <meta property="og:description" content="Computer engineer, 5+ years building web applications, REST APIs and ERP systems with ASP.NET Core, Symfony and Angular. Open to relocation and remote." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:image" content="assets/manel-circle.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manel Ben Rached",
+    "jobTitle": "Full-Stack Web Developer",
+    "email": "mailto:manelbenrached11@gmail.com",
+    "telephone": "+216 28 304 531",
+    "address": { "@type": "PostalAddress", "addressLocality": "Sfax", "addressCountry": "TN" },
+    "knowsLanguage": ["ar", "fr", "en", "de"],
+    "knowsAbout": ["Symfony", "PHP", "Laravel", "Spring Boot", "ASP.NET Core", "Blazor", "C#", "Angular", "REST API", "ERP", "Docker", "CI/CD"],
+    "sameAs": ["https://www.linkedin.com/in/manel-ben-rached-28802a150/"]
+  }
+  </script>
+
+  <script>
+    /* Pick the language before first paint: ?lang= > saved choice > browser language > English */
+    (function () {
+      var lang = null;
+      try {
+        lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("mbr-lang");
+      } catch (e) {}
+      if (lang !== "en" && lang !== "fr") {
+        lang = (navigator.language || "en").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+      }
+      document.documentElement.lang = lang;
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/manel-circle.png" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="Manel Ben Rached">
+        <span class="nav__mark">M</span>
+        <span>Manel Ben Rached</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#about"><span lang="en">About</span><span lang="fr">Profil</span></a>
+        <a href="#skills"><span lang="en">Skills</span><span lang="fr">Compétences</span></a>
+        <a href="#experience"><span lang="en">Experience</span><span lang="fr">Expérience</span></a>
+        <a href="#projects"><span lang="en">Projects</span><span lang="fr">Projets</span></a>
+        <a href="#education"><span lang="en">Education</span><span lang="fr">Formation</span></a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Changer de langue / Switch language">
+          <span lang="en">FR</span><span lang="fr">EN</span>
+        </button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+          <span class="theme-toggle__icon">☾</span>
+        </button>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="eyebrow">
+            <span lang="en">Open to international roles · Relocation &amp; remote</span>
+            <span lang="fr">Ouverte aux opportunités à l'international · Relocalisation &amp; remote</span>
+          </p>
+          <h1>Manel Ben Rached</h1>
+          <p class="hero__role">
+            <span lang="en">Computer Engineer &amp; Full-Stack Web Developer</span>
+            <span lang="fr">Ingénieure Informatique &amp; Développeuse Web Full-Stack</span>
+          </p>
+          <p class="hero__desc" lang="en">
+            5+ years building robust, maintainable business applications and <strong>ERP systems</strong>,
+            from ASP.NET Core and Symfony back-ends to Angular and React front-ends, with a strong focus on
+            REST APIs, code quality and DevOps.
+          </p>
+          <p class="hero__desc" lang="fr">
+            Plus de 5 ans à concevoir des applications métier et des <strong>ERP</strong> robustes et
+            maintenables, du back-end ASP.NET Core et Symfony au front-end Angular et React, avec une
+            culture API REST, qualité logicielle et DevOps.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">
+              <span lang="en">Get in touch</span><span lang="fr">Me contacter</span>
+            </a>
+            <a href="assets/Manel_Ben_Rached_CV_EN.pdf" download class="btn btn--secondary" lang="en">Download CV (EN)</a>
+            <a href="assets/Manel_Ben_Rached_CV_FR.pdf" download class="btn btn--secondary" lang="fr">Télécharger le CV (FR)</a>
+          </div>
+
+          <dl class="hero__facts">
+            <div>
+              <dt><span lang="en">Based in</span><span lang="fr">Basée à</span></dt>
+              <dd><span lang="en">Sfax, Tunisia (UTC+1)</span><span lang="fr">Sfax, Tunisie (UTC+1)</span></dd>
+            </div>
+            <div>
+              <dt><span lang="en">Open to</span><span lang="fr">Mobilité</span></dt>
+              <dd><span lang="en">Relocation · Remote</span><span lang="fr">Relocalisation · Remote</span></dd>
+            </div>
+            <div>
+              <dt><span lang="en">Languages</span><span lang="fr">Langues</span></dt>
+              <dd>EN · FR · AR</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="profile reveal">
+          <div class="profile__image">
+            <img src="assets/manel-circle.png" alt="Manel Ben Rached" width="600" height="600" />
+          </div>
+          <div class="profile__body">
+            <p class="profile__status"><span></span>
+              <em lang="en">Available for new opportunities</em><em lang="fr">Disponible pour de nouvelles opportunités</em>
+            </p>
+            <div class="profile__stats">
+              <div class="stat">
+                <strong><span class="stat__num" data-count="5">0</span>+</strong>
+                <span lang="en">years of experience</span><span lang="fr">ans d'expérience</span>
+              </div>
+              <div class="stat">
+                <strong><span class="stat__num" data-count="3">0</span></strong>
+                <span lang="en">companies</span><span lang="fr">entreprises</span>
+              </div>
+              <div class="stat">
+                <strong><span class="stat__num" data-count="4">0</span></strong>
+                <span>certifications</span>
+              </div>
+            </div>
+            <div class="profile__links">
+              <a href="https://www.linkedin.com/in/manel-ben-rached-28802a150/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="mailto:manelbenrached11@gmail.com">Email</a>
+              <a href="tel:+21628304531"><span lang="en">Phone</span><span lang="fr">Téléphone</span></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">About</span><span lang="fr">Profil</span></p>
+          <h2>
+            <span lang="en">A product-minded developer focused on quality and delivery.</span>
+            <span lang="fr">Une développeuse orientée produit, qualité et livraison.</span>
+          </h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal" lang="en">
+            <p>
+              I hold a <strong>Master's-level engineering degree</strong> in Software Engineering and
+              Business Intelligence and have been building complete web applications for over 5 years:
+              data modelling, back-end design, front-end integration, secure REST APIs, testing and
+              deployment.
+            </p>
+            <p>
+              I specialise in <strong>ERP</strong> and business management systems (sales, purchasing,
+              inventory, point of sale, invoicing and reporting), delivered both in-house and as a
+              freelancer.
+            </p>
+            <p>
+              I work in Agile/Scrum teams, with Symfony as my main framework alongside Laravel,
+              Java/Spring Boot and Angular. I enjoy turning business requirements into clear, reliable
+              software that is easy to evolve, and I work comfortably in English and French with
+              distributed teams.
+            </p>
+          </div>
+          <div class="about__text reveal" lang="fr">
+            <p>
+              Diplômée ingénieure (niveau Master, Bac+5) en Génie Logiciel et Informatique
+              Décisionnelle, je développe des applications web complètes depuis plus de 5 ans :
+              modélisation, conception back-end, intégration front-end, API REST sécurisées, tests et
+              déploiements.
+            </p>
+            <p>
+              Je suis spécialisée dans la conception d'<strong>ERP</strong> et de systèmes de gestion
+              d'entreprise (ventes, achats, stocks, caisses, facturation et reporting), menés aussi bien
+              en entreprise qu'en freelance.
+            </p>
+            <p>
+              J'évolue en environnement Agile/Scrum avec une préférence forte pour Symfony, complétée par
+              Laravel, Java/Spring Boot et Angular. J'aime transformer un besoin métier en solution claire,
+              fiable et facile à faire évoluer, et je travaille aisément en français et en anglais avec
+              des équipes distribuées.
+            </p>
+          </div>
+
+          <div class="focus-grid reveal">
+            <article>
+              <span>01</span>
+              <h3><span lang="en">Web architecture</span><span lang="fr">Architecture web</span></h3>
+              <p lang="en">Project structure, REST APIs, security and application performance.</p>
+              <p lang="fr">Structuration de projets, API REST, sécurité et performance applicative.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3><span lang="en">Business interfaces</span><span lang="fr">Interfaces métier</span></h3>
+              <p lang="en">Responsive front-ends, dashboards, workflows and admin back-offices.</p>
+              <p lang="fr">Front-end responsive, tableaux de bord, workflows et back-offices.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3><span lang="en">Delivery &amp; DevOps</span><span lang="fr">Industrialisation</span></h3>
+              <p lang="en">Docker, CI/CD pipelines, automated testing and code quality (SonarQube).</p>
+              <p lang="fr">Docker, CI/CD, tests automatisés et qualité de code (SonarQube).</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3><span lang="en">ERP &amp; business systems</span><span lang="fr">ERP &amp; gestion d'entreprise</span></h3>
+              <p lang="en">ERP and CRM design: sales, purchasing, inventory, POS, invoicing and analytics.</p>
+              <p lang="fr">Conception d'ERP et de CRM : ventes, achats, stocks, caisses, facturation et statistiques.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">Skills</span><span lang="fr">Compétences</span></p>
+          <h2><span lang="en">Tech stack</span><span lang="fr">Stack technique</span></h2>
+        </header>
+
+        <div class="skills">
+          <article class="skill-card reveal">
+            <h3>Back-End</h3>
+            <div class="chips">
+              <span class="chip--top">Symfony</span>
+              <span>PHP</span>
+              <span>Laravel</span>
+              <span>CakePHP</span>
+              <span>CodeIgniter</span>
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span class="chip--top">C# / ASP.NET Core</span>
+              <span>Dapper</span>
+              <span>Doctrine</span>
+              <span>Blazor</span>
+              <span>EF Core</span>
+              <span>REST APIs</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3>Front-End</h3>
+            <div class="chips">
+              <span>Angular</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Twig</span>
+              <span>Tailwind</span>
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Bootstrap</span>
+              <span>jQuery</span>
+              <span>Ajax</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span lang="en">Databases</span><span lang="fr">Données</span></h3>
+            <div class="chips">
+              <span>MySQL</span>
+              <span>MariaDB</span>
+              <span>PostgreSQL</span>
+              <span>SQL Server</span>
+              <span lang="en">Data modelling</span>
+              <span lang="fr">Modélisation</span>
+              <span>Reporting</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span lang="en">DevOps &amp; Testing</span><span lang="fr">DevOps &amp; Qualité</span></h3>
+            <div class="chips">
+              <span>Docker</span>
+              <span>Kubernetes</span>
+              <span>GitLab CI/CD</span>
+              <span>SonarQube</span>
+              <span>PHPUnit</span>
+              <span>JUnit</span>
+              <span>Selenium</span>
+              <span>Robot Framework</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span lang="en">Ways of working</span><span lang="fr">Gestion de projet</span></h3>
+            <div class="chips">
+              <span>Agile/Scrum</span>
+              <span>Jira</span>
+              <span>Trello</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>GitLab</span>
+              <span>Bitbucket</span>
+              <span>UML</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">Experience</span><span lang="fr">Expérience</span></p>
+          <h2><span lang="en">Professional experience</span><span lang="fr">Parcours professionnel</span></h2>
+        </header>
+
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <div class="tl-date"><span lang="en">Oct 2023 – Present</span><span lang="fr">Oct. 2023 – Présent</span></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div>
+                  <h3><span lang="en">Full-Stack Developer, .NET / PHP</span><span lang="fr">Développeuse Full-Stack .NET / PHP</span></h3>
+                  <p>Leader Soft · <span lang="en">Tunisia</span><span lang="fr">Tunisie</span></p>
+                </div>
+                <span>ASP.NET Core · Blazor · Symfony</span>
+              </div>
+              <ul lang="en">
+                <li>Migrated the company's <strong>VB6 desktop ERP to ASP.NET Core 9 / Blazor Server</strong>: 30+ business modules, 570+ pages, 1,300+ C# files.</li>
+                <li>Modular, domain-based architecture with EF Core 9 + MariaDB, multi-company support with dynamic schema-drift handling, fine-grained permissions.</li>
+                <li>Rebuilt the reporting layer: replacing Crystal Reports (530 legacy reports) with Bold Reports, FastReport and QuestPDF.</li>
+                <li>Delivery automation: PowerShell packaging and deployment scripts, Windows Service hosting, .NET print agent.</li>
+                <li>Secure REST APIs to external systems; custom e-commerce modules (Symfony / PHP).</li>
+              </ul>
+              <ul lang="fr">
+                <li>Migration de l'<strong>ERP de bureau VB6 vers ASP.NET Core 9 / Blazor Server</strong> : 30+ modules métier, 570+ pages, 1 300+ fichiers C#.</li>
+                <li>Architecture modulaire par domaine, EF Core 9 + MariaDB, multi-société avec gestion dynamique des écarts de schéma, droits fins.</li>
+                <li>Refonte du reporting : remplacement de Crystal Reports (530 états hérités) par Bold Reports, FastReport et QuestPDF.</li>
+                <li>Industrialisation : scripts PowerShell de packaging et de déploiement, service Windows, agent d'impression .NET.</li>
+                <li>API REST sécurisées vers des systèmes externes ; modules e-commerce sur mesure (Symfony / PHP).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-date"><span lang="en">Sep 2022 – Oct 2023</span><span lang="fr">Sept. 2022 – Oct. 2023</span></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div>
+                  <h3><span lang="en">Web Developer</span><span lang="fr">Développeuse Web</span></h3>
+                  <p>Sofrecom · <span lang="en">Orange Group</span><span lang="fr">Groupe Orange</span></p>
+                </div>
+                <span>Symfony · Angular · CI/CD</span>
+              </div>
+              <ul lang="en">
+                <li>Designed and developed enterprise web applications with Symfony and Angular.</li>
+                <li>Implemented and maintained CI/CD pipelines to speed up deployments.</li>
+                <li>Containerised environments with Docker; automated quality analysis with SonarQube and PHPUnit.</li>
+              </ul>
+              <ul lang="fr">
+                <li>Conception et développement d'applications web avec Symfony et Angular.</li>
+                <li>Implémentation et gestion de pipelines CI/CD pour accélérer les déploiements.</li>
+                <li>Conteneurisation avec Docker, analyse qualité avec SonarQube et PHPUnit.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-date"><span lang="en">Sep 2021 – Sep 2022</span><span lang="fr">Sept. 2021 – Sept. 2022</span></div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div>
+                  <h3><span lang="en">Web Developer</span><span lang="fr">Développeuse Web</span></h3>
+                  <p>MTD Groupe · <span lang="en">Tunisia</span><span lang="fr">Tunisie</span></p>
+                </div>
+                <span>CakePHP · ERP · CRM</span>
+              </div>
+              <ul lang="en">
+                <li>Built a full <strong>ERP</strong>: sales, purchasing, inventory, point of sale, stock movements.</li>
+                <li>Analytics and reporting modules, dashboards and data import/export.</li>
+                <li>Developed a <strong>CRM</strong>: customer follow-up, history and sales opportunities.</li>
+              </ul>
+              <ul lang="fr">
+                <li>Développement d'un <strong>ERP</strong> complet : ventes, achats, stocks, caisses, bons d'entrée/sortie et mouvements.</li>
+                <li>Modules d'analyse et de statistiques, tableaux de bord et import/export de données.</li>
+                <li>Développement d'un <strong>CRM</strong> : suivi client, historique et opportunités.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-date">2019 – 2021</div>
+            <div class="tl-card">
+              <div class="tl-top">
+                <div>
+                  <h3><span lang="en">Engineering internships</span><span lang="fr">Stages ingénieur &amp; PFE</span></h3>
+                  <p>Altair Solution · Freedom Of Dev · Gfi (<span lang="en">now Inetum</span><span lang="fr">aujourd'hui Inetum</span>)</p>
+                </div>
+                <span>Symfony · Angular · Spring Boot</span>
+              </div>
+              <ul lang="en">
+                <li>Final-year project: digital services marketplace (Symfony 4, Angular 10, Docker), graded with highest honours.</li>
+                <li>Recruitment platform with candidate tracking and auto-graded online technical tests.</li>
+                <li>Web application for booking medical appointments.</li>
+              </ul>
+              <ul lang="fr">
+                <li>PFE : marketplace de services digitaux (Symfony 4, Angular 10, Docker), mention Très Bien.</li>
+                <li>Plateforme de recrutement avec suivi des candidatures et tests techniques en ligne corrigés automatiquement.</li>
+                <li>Application web de prise de rendez-vous médicaux.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">What I bring</span><span lang="fr">Ce que j'apporte</span></p>
+          <h2><span lang="en">How I can help your team</span><span lang="fr">Ce que je peux apporter à votre équipe</span></h2>
+        </header>
+
+        <div class="services">
+          <article class="service service--highlight reveal">
+            <h3><span lang="en">Custom ERP &amp; CRM</span><span lang="fr">ERP &amp; CRM sur mesure</span></h3>
+            <p lang="en">End-to-end business systems (sales, inventory, purchasing, POS, invoicing, dashboards), proven in companies and freelance projects.</p>
+            <p lang="fr">Solutions de gestion complètes (ventes, stocks, achats, caisses, facturation, tableaux de bord), éprouvées en entreprise comme en freelance.</p>
+          </article>
+          <article class="service reveal">
+            <h3><span lang="en">REST APIs &amp; integrations</span><span lang="fr">API REST &amp; intégrations</span></h3>
+            <p lang="en">Well-structured back-ends, secure data exchange and integration with external systems.</p>
+            <p lang="fr">Back-end structuré, échanges sécurisés et connexion avec des systèmes externes.</p>
+          </article>
+          <article class="service reveal">
+            <h3>E-commerce</h3>
+            <p lang="en">Catalogues, carts, orders, online payment and tailored admin back-offices.</p>
+            <p lang="fr">Catalogues, paniers, commandes, paiement en ligne et back-office adapté.</p>
+          </article>
+          <article class="service reveal">
+            <h3><span lang="en">DevOps &amp; deployment</span><span lang="fr">DevOps &amp; mise en ligne</span></h3>
+            <p lang="en">Docker, delivery environments, CI/CD pipelines and production stability.</p>
+            <p lang="fr">Docker, environnements de livraison, pipelines CI/CD et stabilisation de production.</p>
+          </article>
+          <article class="service reveal">
+            <h3><span lang="en">Legacy modernisation</span><span lang="fr">Modernisation d'applications</span></h3>
+            <p lang="en">Migrating legacy desktop software to modern web platforms (e.g. VB6 to ASP.NET Core / Blazor), refactoring and new features.</p>
+            <p lang="fr">Migration de logiciels de bureau vers le web (ex. VB6 vers ASP.NET Core / Blazor), refonte progressive et évolutions.</p>
+          </article>
+          <article class="service reveal">
+            <h3><span lang="en">Quality &amp; testing</span><span lang="fr">Qualité &amp; tests</span></h3>
+            <p lang="en">Unit and end-to-end testing (PHPUnit, JUnit, Selenium), code reviews and static analysis.</p>
+            <p lang="fr">Tests unitaires et end-to-end (PHPUnit, JUnit, Selenium), revues de code et analyse statique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">Projects</span><span lang="fr">Projets</span></p>
+          <h2><span lang="en">Selected work</span><span lang="fr">Réalisations sélectionnées</span></h2>
+          <p lang="en">Projects delivered in companies, during engineering internships and on my own.</p>
+          <p lang="fr">Une sélection de projets développés en entreprise, en stage ingénieur et en autonomie.</p>
+        </header>
+
+        <div class="proj-filter reveal" id="projFilter">
+          <button class="pf-btn active" type="button" data-filter="all"><span lang="en">All</span><span lang="fr">Tous</span></button>
+          <button class="pf-btn" type="button" data-filter="entreprise"><span lang="en">Company</span><span lang="fr">Entreprise</span></button>
+          <button class="pf-btn" type="button" data-filter="freelance"><span lang="en">Other projects</span><span lang="fr">Autres projets</span></button>
+        </div>
+
+        <div class="projects" id="projGrid">
+          <article class="proj proj--featured reveal" data-cat="entreprise">
+            <div class="proj__visual">
+              <div class="product-shot">
+                <div class="product-shot__bar"></div>
+                <a class="product-shot__link" href="assets/erp/erp-1.png" target="_blank" rel="noopener">
+                  <img class="product-shot__img" src="assets/erp/erp-1.png" alt="ERP web application built with ASP.NET Core / Blazor" loading="lazy" onerror="this.parentNode.remove()" />
+                </a>
+                <div class="product-shot__layout">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <div class="proj__body">
+              <p class="proj__label"><span lang="en">Featured · Leader Soft · Legacy modernisation</span><span lang="fr">Projet phare · Leader Soft · Modernisation</span></p>
+              <h3><span lang="en">Enterprise ERP: migration from VB6 to ASP.NET Core 9</span><span lang="fr">ERP d'entreprise : migration de VB6 vers ASP.NET Core 9</span></h3>
+              <p lang="en">
+                Migration of the company's legacy VB6 desktop ERP to a modern web application built with
+                <strong>ASP.NET Core 9 / Blazor Server</strong>. All business logic was carried over into a
+                modular architecture (one module per business domain: services, models, pages) with
+                multi-company support, fine-grained user permissions, a reporting engine and Excel/PDF exports.
+              </p>
+              <p lang="fr">
+                Migration de l'ERP historique de l'entreprise, une application de bureau VB6, vers une
+                application web moderne en <strong>ASP.NET Core 9 / Blazor Server</strong>. Toute la logique
+                métier a été reprise dans une architecture modulaire (un module par domaine : services,
+                modèles, pages), avec gestion multi-société, droits utilisateurs fins, moteur d'états
+                et exports Excel/PDF.
+              </p>
+              <div class="proj__metrics">
+                <div><strong>30+</strong><span lang="en">business modules</span><span lang="fr">modules métier</span></div>
+                <div><strong>570+</strong><span lang="en">Blazor pages</span><span lang="fr">pages Blazor</span></div>
+                <div><strong>1,300+</strong><span lang="en">C# files</span><span lang="fr">fichiers C#</span></div>
+              </div>
+              <p class="proj__note"><span lang="en">Business modules:</span><span lang="fr">Modules métier couverts :</span></p>
+              <div class="chips chips--sm" lang="en">
+                <span class="chip--top">Multi-company</span>
+                <span>Sales &amp; Invoicing</span>
+                <span>Purchasing</span>
+                <span>Stock &amp; Inventory</span>
+                <span>Cash &amp; Bank</span>
+                <span>Accounting</span>
+                <span>Payroll</span>
+                <span>Fixed assets</span>
+                <span>Maintenance (CMMS)</span>
+                <span>Production</span>
+                <span>Hatchery · Farming · Slaughterhouse</span>
+                <span>Oil mill</span>
+                <span>Reporting &amp; BI</span>
+                <span>Users &amp; Permissions</span>
+              </div>
+              <div class="chips chips--sm" lang="fr">
+                <span class="chip--top">Multi-société</span>
+                <span>Ventes &amp; Facturation</span>
+                <span>Achats</span>
+                <span>Stock &amp; Inventaire</span>
+                <span>Caisse &amp; Banque</span>
+                <span>Comptabilité</span>
+                <span>Paie</span>
+                <span>Immobilisations</span>
+                <span>GMAO</span>
+                <span>Production</span>
+                <span>Couvoir · Élevage · Abattoir</span>
+                <span>Huilerie</span>
+                <span>États &amp; BI</span>
+                <span>Utilisateurs &amp; Droits</span>
+              </div>
+              <p class="proj__note"><span lang="en">Tech stack:</span><span lang="fr">Technologies :</span></p>
+              <div class="chips chips--sm">
+                <span class="chip--top">ASP.NET Core 9</span>
+                <span>Blazor Server</span>
+                <span>C#</span>
+                <span>MudBlazor</span>
+                <span>EF Core 9</span>
+                <span>MariaDB</span>
+                <span>Bold Reports</span>
+                <span>FastReport</span>
+                <span>QuestPDF</span>
+                <span>ClosedXML</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="freelance">
+            <div class="proj__body">
+              <p class="proj__label"><span lang="en">SaaS · Governance, risk &amp; compliance</span><span lang="fr">SaaS · Gouvernance, risques &amp; conformité</span></p>
+              <h3>Comply Mug</h3>
+              <p lang="en">Multi-tenant GRC platform: risk register with FAIR quantitative analysis, controls and frameworks, audits, policies, vendor assessments, executive dashboard, MFA, API keys and an AI compliance assistant (Claude API).</p>
+              <p lang="fr">Plateforme GRC multi-tenant : registre des risques avec analyse FAIR, contrôles et référentiels, audits, politiques, évaluation des fournisseurs, tableau de bord exécutif, MFA, clés d'API et assistant IA (API Claude).</p>
+              <div class="chips chips--sm">
+                <span class="chip--top">Symfony 7.4</span>
+                <span>MariaDB</span>
+                <span>Tailwind</span>
+                <span>MFA</span>
+                <span>AI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="freelance">
+            <div class="proj__body">
+              <p class="proj__label">API + Web · <span lang="en">Agriculture</span><span lang="fr">Agriculture</span></p>
+              <h3><span lang="en">Poultry farm management</span><span lang="fr">Gestion d'élevage avicole</span></h3>
+              <p lang="en">Buildings, chick placements, lots, stock entries and daily reports with a bilingual French/Arabic UI. API first built in ASP.NET Core 8 (JWT, Swagger, Dapper), then migrated to Symfony 7 with every route preserved.</p>
+              <p lang="fr">Bâtiments, mises en place, lots, entrées de stock et rapports journaliers, interface bilingue français/arabe. API d'abord en ASP.NET Core 8 (JWT, Swagger, Dapper), puis migrée vers Symfony 7 en conservant toutes les routes.</p>
+              <div class="chips chips--sm">
+                <span class="chip--top">ASP.NET Core 8</span>
+                <span>Symfony 7</span>
+                <span>React</span>
+                <span>JWT</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="freelance">
+            <div class="proj__body">
+              <p class="proj__label">VB6 → Symfony · <span lang="en">Manufacturing</span><span lang="fr">Production</span></p>
+              <h3><span lang="en">GPAO: production management</span><span lang="fr">GPAO : gestion de production</span></h3>
+              <p lang="en">Web migration of a VB6 desktop application: raw materials and finished goods, manufacturing orders, storage cells, machines and dashboard.</p>
+              <p lang="fr">Migration web d'une application de bureau VB6 : matières et produits finis, ordres de fabrication, cellules de stockage, machines et tableau de bord.</p>
+              <div class="chips chips--sm">
+                <span class="chip--top">Symfony 6.4</span>
+                <span>Doctrine</span>
+                <span>Twig</span>
+                <span>Bootstrap 5</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="entreprise">
+            <div class="proj__body">
+              <p class="proj__label">Sofrecom (Orange) · CI/CD</p>
+              <h3><span lang="en">Enterprise web applications</span><span lang="fr">Applications web d'entreprise</span></h3>
+              <p lang="en">Symfony / Angular development with CI/CD pipelines and automated quality analysis.</p>
+              <p lang="fr">Développement Symfony / Angular et pipelines CI/CD avec analyse qualité automatisée.</p>
+              <div class="chips chips--sm">
+                <span>Symfony</span>
+                <span>Angular</span>
+                <span>GitLab CI/CD</span>
+                <span>SonarQube</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="entreprise">
+            <div class="proj__body">
+              <p class="proj__label">MTD Groupe · ERP/CRM</p>
+              <h3><span lang="en">Business management system</span><span lang="fr">Système de gestion d'entreprise</span></h3>
+              <p lang="en">ERP covering sales, purchasing, inventory, stock movements, analytics, import/export and CRM.</p>
+              <p lang="fr">ERP couvrant ventes, achats, stocks, mouvements, analyses, import/export et CRM.</p>
+              <div class="chips chips--sm">
+                <span>CakePHP</span>
+                <span>PHP</span>
+                <span>JavaScript</span>
+                <span>Ajax</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj reveal" data-cat="entreprise">
+            <div class="proj__body">
+              <p class="proj__label"><span lang="en">Altair Solution · Final-year project</span><span lang="fr">Altair Solution · PFE</span></p>
+              <h3><span lang="en">Digital services marketplace</span><span lang="fr">Marketplace de services digitaux</span></h3>
+              <p lang="en">E-commerce platform with products, categories, cart, orders, payment and administration.</p>
+              <p lang="fr">Plateforme e-commerce avec produits, catégories, panier, commandes, paiement et administration.</p>
+              <div class="chips chips--sm">
+                <span>Symfony 4</span>
+                <span>Angular 10</span>
+                <span>Docker</span>
+                <span>UML</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker"><span lang="en">Education</span><span lang="fr">Formation</span></p>
+          <h2><span lang="en">Degrees &amp; certifications</span><span lang="fr">Diplômes &amp; certifications</span></h2>
+        </header>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <span>2021</span>
+            <h3><span lang="en">Computer Engineering Degree (Master's level)</span><span lang="fr">Diplôme d'Ingénieur en Informatique (Bac+5, niveau Master)</span></h3>
+            <p lang="en">IIT, Sfax · Software Engineering &amp; Business Intelligence</p>
+            <p lang="fr">IIT, Sfax · Génie Logiciel &amp; Informatique Décisionnelle</p>
+          </article>
+          <article class="edu-card reveal">
+            <span>2018</span>
+            <h3><span lang="en">Bachelor's Degree in Computer Science &amp; Multimedia</span><span lang="fr">Licence fondamentale en Informatique &amp; Multimédia</span></h3>
+            <p>ISIMS, Sfax</p>
+          </article>
+        </div>
+
+        <div class="extras" id="certifications">
+          <article class="extra-card reveal">
+            <h3>Certifications</h3>
+            <ul>
+              <li>Microsoft Technology Associate (MTA)</li>
+              <li>Microsoft Object-Oriented Programming</li>
+              <li>IBM Big Data</li>
+              <li><span lang="en">Oracle Academy: Java Foundations</span><span lang="fr">Oracle Académie : Java Fondations</span></li>
+            </ul>
+          </article>
+
+          <article class="extra-card reveal">
+            <h3><span lang="en">Languages</span><span lang="fr">Langues</span></h3>
+            <div class="lang">
+              <div class="lang__row"><span><span lang="en">English</span><span lang="fr">Anglais</span></span><span><span lang="en">Professional working</span><span lang="fr">Professionnel</span></span></div>
+              <div class="lang__bar"><i style="--lvl:75%"></i></div>
+            </div>
+            <div class="lang">
+              <div class="lang__row"><span><span lang="en">French</span><span lang="fr">Français</span></span><span><span lang="en">Fluent</span><span lang="fr">Courant</span></span></div>
+              <div class="lang__bar"><i style="--lvl:90%"></i></div>
+            </div>
+            <div class="lang">
+              <div class="lang__row"><span><span lang="en">Arabic</span><span lang="fr">Arabe</span></span><span><span lang="en">Native</span><span lang="fr">Langue maternelle</span></span></div>
+              <div class="lang__bar"><i style="--lvl:100%"></i></div>
+            </div>
+            <div class="lang">
+              <div class="lang__row"><span><span lang="en">German</span><span lang="fr">Allemand</span></span><span><span lang="en">Basic</span><span lang="fr">Notions</span></span></div>
+              <div class="lang__bar"><i style="--lvl:40%"></i></div>
+            </div>
+          </article>
+
+          <article class="extra-card reveal">
+            <h3><span lang="en">Interests</span><span lang="fr">Centres d'intérêt</span></h3>
+            <div class="chips">
+              <span lang="en">Volunteering (Red Crescent)</span>
+              <span lang="fr">Bénévolat (Croissant-Rouge)</span>
+              <span lang="en">Travel</span>
+              <span lang="fr">Voyages</span>
+              <span lang="en">Language learning</span>
+              <span lang="fr">Langues étrangères</span>
+              <span>Basketball</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__kicker">Contact</p>
+          <h2><span lang="en">Let's work together.</span><span lang="fr">Travaillons ensemble.</span></h2>
+          <p lang="en">Open to full-time positions abroad (with relocation) and remote roles. Feel free to reach out about an opportunity or an interview.</p>
+          <p lang="fr">Ouverte aux postes en CDI à l'étranger (avec relocalisation) et aux postes en remote. N'hésitez pas à me contacter pour une opportunité ou un entretien.</p>
+        </header>
+
+        <div class="contact">
+          <a class="contact-card reveal" href="mailto:manelbenrached11@gmail.com">
+            <span>Email</span>
+            <strong>manelbenrached11@gmail.com</strong>
+          </a>
+          <a class="contact-card reveal" href="https://www.linkedin.com/in/manel-ben-rached-28802a150/" target="_blank" rel="noopener">
+            <span>LinkedIn</span>
+            <strong>/in/manel-ben-rached</strong>
+          </a>
+          <a class="contact-card reveal" href="tel:+21628304531">
+            <span><span lang="en">Phone</span><span lang="fr">Téléphone</span></span>
+            <strong>+216 28 304 531</strong>
+          </a>
+          <div class="contact-card reveal">
+            <span><span lang="en">Location</span><span lang="fr">Localisation</span></span>
+            <strong><span lang="en">Sfax, Tunisia · Open to relocation</span><span lang="fr">Sfax, Tunisie · Mobile à l'international</span></strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Manel Ben Rached.</p>
+      <a href="#hero"><span lang="en">Back to top</span><span lang="fr">Retour en haut</span></a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
